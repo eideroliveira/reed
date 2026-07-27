@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reed — Support</title>
+<meta name="description" content="Support for Reed, the saxophone practice coach for iPhone and iPad that listens, measures and grades what you actually played.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+
+<header>
+  <a class="wordmark" href="./">
+    <img src="icon.png" alt="">
+    <span><strong>Reed</strong>Saxophone practice coach</span>
+  </a>
+</header>
+
+<h1>Support</h1>
+<p class="updated">Reed listens to you play, measures what actually happened,
+grades it, and tells you what to change. For iPhone and iPad.</p>
+
+<div class="panel">
+  <h2>Get help</h2>
+  <p>Bug reports, questions and feature requests all go to
+  <a href="https://github.com/eideroliveira/reed/issues">the issue
+  tracker</a>. Please say which iPhone or iPad you are using, which horn you
+  had selected, and what you expected to happen.</p>
+</div>
+
+<h2>Common questions</h2>
+
+<h3>It says it can't hear me</h3>
+<p>Check <strong>Settings → Reed → Microphone</strong> is on. If it is, run
+<strong>Settings → Instrument check</strong> inside Reed: it measures the noise
+floor of your room and your microphone, which is what decides what counts as
+playing and what counts as the room. A run where the microphone heard nothing
+is discarded rather than scored, so a covered microphone never shows up as a
+sudden collapse in your playing.</p>
+
+<h3>My timing score looks worse than I played</h3>
+<p>Onset timing carries the round-trip audio latency of your device. Reed
+subtracts the reported input and output latency, but a Bluetooth speaker or
+headphones add delay that cannot be measured reliably. Wired headphones or the
+built-in speaker give the honest number.</p>
+
+<h3>My scores have stopped improving</h3>
+<p>Before assuming it is you, check the horn. A saxophone that has stopped
+sealing looks exactly like a player who has stopped improving, and it is the
+most common false plateau there is. <strong>Care → What your scores can tell
+you</strong> reads your low-register tone and attack history: a slow leak
+usually shows up as the bottom of the horn getting harder while everything else
+holds. It stops short of diagnosing, on purpose — a tired reed and a cold room
+make the same shape — so it tells you which cheap causes to rule out first, and
+when it is worth booking a leak-light test with a tech.</p>
+
+<h3>How does Care know when something is due?</h3>
+<p>Each routine runs on its own clock, and a tick only counts inside its own
+round: the pack-down list clears at midnight, the weekly after seven days.
+Completing the last step of a routine logs the date, and that is what "due in
+three days", "overdue by seven" and the pack-down streak are counted from. The
+screen opens on whatever is furthest past due.</p>
+
+<h3>Which horn should I pick?</h3>
+<p>Whichever you actually play — soprano, alto or tenor. Everything re-tunes to
+it: target frequencies, the concert-pitch readout and the tuner. Written pitch
+never changes. Scores are kept separately per horn, so your alto history is
+never averaged into your tenor one.</p>
+
+<h3>Why is altissimo locked?</h3>
+<p>Advanced material unlocks on a measured score rather than a level number.
+Altissimo opens at tone steadiness 80 or better, sixteenth-note riffs at timing
+70 or better. Keep playing the foundation drills and they open on their own.</p>
+
+<h3>The song runs away from me</h3>
+<p>Open it and switch the player to <strong>Note by note</strong>. It cues one
+note, then waits until you actually play it before moving on — the clock is you
+rather than a tempo — and tells you which way to move if you are off. Once
+you have found five in a row first try it stops sounding the cue, because at
+that point you are reading rather than echoing. <strong>Practice</strong> mode
+runs at a tempo you set and judges each note as the playhead passes;
+<strong>Listen</strong> just plays the line.</p>
+
+<h3>Do I need an API key?</h3>
+<p>No. Grading is entirely on-device and works with no key and no network. A
+Gemini API key is optional, and adds two things: written coaching in plain
+English, and importing songs from a recording or a sheet. Without one, coaching
+falls back to a rule set that runs on the device.</p>
+
+<h3>Which Gemini model does it use?</h3>
+<p>Whichever you pick in <strong>Settings → AI coach → Model</strong>. Reed asks
+Google which models your key can actually use rather than pinning one in the
+app, so the list stays current. The default, Automatic, follows Google's own
+latest Flash model — leave it there unless you have a reason not to.</p>
+
+<h3>How do I delete my data?</h3>
+<p><strong>Settings → Data</strong> erases history, songs, calibration and the
+stored API key, and can export your full history as CSV first. Deleting the app
+removes everything.</p>
+
+<div class="panel">
+  <h2>Privacy</h2>
+  <p>No account, no server, no tracking. Practice audio is analysed in memory
+  and dropped — it is never saved or uploaded. Read the
+  <a href="privacy.html">full privacy policy</a>.</p>
+</div>
+
+<footer>
+  <nav>
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</footer>
+
+</main>
+</body>
+</html>
